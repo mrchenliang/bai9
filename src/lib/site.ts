@@ -1,10 +1,17 @@
+/** Stable public origin for canonicals, sitemap, and JSON-LD. */
 export function siteOrigin(): string {
+  const explicit = process.env.NEXT_PUBLIC_SITE_URL?.trim();
+  if (explicit) return explicit.replace(/\/$/, "");
+
   if (process.env.VERCEL_PROJECT_PRODUCTION_URL) {
     return `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`;
   }
+
+  // Preview / local only — never preferred for production canonicals.
   if (process.env.VERCEL_URL) {
     return `https://${process.env.VERCEL_URL}`;
   }
+
   return "http://localhost:3000";
 }
 

@@ -2,6 +2,9 @@ import type { MetadataRoute } from "next";
 import { brands, skus } from "@/catalog";
 import { siteOrigin } from "@/lib/site";
 
+// Resolve origin from the deploy environment, not a localhost build snapshot.
+export const dynamic = "force-dynamic";
+
 const STATIC_PATHS = [
   "/",
   "/tiers",
@@ -12,9 +15,9 @@ const STATIC_PATHS = [
   "/houses",
   "/aromas",
   "/about",
-];
+] as const;
 
-const STATIC_PRIORITY: Record<string, number> = {
+const STATIC_PRIORITY: Record<(typeof STATIC_PATHS)[number], number> = {
   "/": 1,
   "/tiers": 0.9,
   "/guide": 0.9,
@@ -28,23 +31,28 @@ const STATIC_PRIORITY: Record<string, number> = {
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const origin = siteOrigin();
-  const now = new Date();
+  // Prefer a stable build-time stamp over `new Date()` on every request so
+  // Google does not see every URL as freshly modified on each crawl.
+  const lastModified = process.env.VERCEL_GIT_COMMIT_AUTHOR_DATE
+    ? new Date(process.env.VERCEL_GIT_COMMIT_AUTHOR_DATE)
+    : new Date();
+
   return [
     ...STATIC_PATHS.map((path) => ({
-      url: `${origin}${path}`,
-      lastModified: now,
+      url: `${origin}${path === "/" ? "" : path}`,
+      lastModified,
       changeFrequency: path === "/" ? ("daily" as const) : ("weekly" as const),
-      priority: STATIC_PRIORITY[path] ?? 0.7,
+      priority: STATIC_PRIORITY[path],
     })),
     ...brands.map((brand) => ({
       url: `${origin}/brand/${brand.id}`,
-      lastModified: now,
+      lastModified,
       changeFrequency: "monthly" as const,
       priority: 0.75,
     })),
     ...skus.map((sku) => ({
       url: `${origin}/sku/${sku.id}`,
-      lastModified: now,
+      lastModified,
       changeFrequency: "weekly" as const,
       priority: 0.8,
     })),

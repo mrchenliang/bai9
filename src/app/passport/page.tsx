@@ -49,16 +49,18 @@ export async function generateMetadata({ searchParams }: PageProps): Promise<Met
   const summary = computePassportSummary(sharedIds);
   const title = `${summary.rank.en} (${summary.rank.zh}) — Drinking Passport`;
   const description = `${summary.tastedCount}/${summary.totalCount} baijiu specimens survived · ${summary.maxAbv}% max ABV · ${summary.provinceCount} provinces · ¥${summary.estBillYuan.toLocaleString("en-US")} est. table bill. ${summary.rank.diagnosis}`;
-  const pageUrl = `/passport?s=${encodeURIComponent(encoded)}`;
 
+  // Shared ?s= URLs are infinite variants — keep them shareable for OG cards but
+  // noindex so GSC does not accumulate "Crawled – currently not indexed" noise.
   return {
     title,
     description,
+    robots: { index: false, follow: true },
     alternates: { canonical: "/passport" },
     openGraph: {
       title,
       description,
-      url: pageUrl,
+      url: "/passport",
       type: "website",
       siteName: SITE_NAME,
       locale: "en_US",
