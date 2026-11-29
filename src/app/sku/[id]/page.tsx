@@ -102,7 +102,13 @@ export default async function SkuPage({ params }: PageProps) {
 
   const origin = siteOrigin();
   const pageUrl = `${origin}/sku/${sku.id}`;
-  const referencePrice = parseReferenceYuan(sku.chinaPrice) ?? printed?.yuan ?? null;
+  // Prefer dated street/sheet figures; fall back to the field-note estimate so every
+  // Product always carries an Offer (required for Google Product snippets).
+  const referencePrice =
+    parseReferenceYuan(sku.chinaPrice) ?? printed?.yuan ?? note.estYuan;
+  const referencePriceLabel = sku.chinaPrice
+    ? sku.chinaPrice
+    : `~¥${referencePrice.toLocaleString("en-US")}`;
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -130,17 +136,15 @@ export default async function SkuPage({ params }: PageProps) {
           ...(tier ? [{ "@type": "PropertyValue", name: "Table Tier", value: `Tier ${tierNum} · ${tier.en} (${tier.zh})` }] : []),
           { "@type": "PropertyValue", name: "Origin", value: `${brand.placeEn}, ${brand.provinceEn}` },
         ],
-        ...(referencePrice
-          ? {
-              offers: {
-                "@type": "Offer",
-                priceCurrency: "CNY",
-                price: referencePrice,
-                availability: "https://schema.org/InStock",
-                url: pageUrl,
-              },
-            }
-          : {}),
+        offers: {
+          "@type": "Offer",
+          priceCurrency: "CNY",
+          price: referencePrice,
+          availability: "https://schema.org/InStock",
+          url: pageUrl,
+          description:
+            "Reference China street or guide price for this bottling. The Chinese Baijiu Museum does not sell bottles.",
+        },
       },
       {
         "@type": "BreadcrumbList",
@@ -192,8 +196,14 @@ export default async function SkuPage({ params }: PageProps) {
           <p className="sub">
             {brand.nameEn} · {brand.distilleryZh}
           </p>
-          {sku.chinaPrice ? <p className="price">{sku.chinaPrice}</p> : null}
+          <p className="price">{referencePriceLabel}</p>
           {sku.chinaNote ? <p className="caption">{sku.chinaNote}</p> : null}
+          {!sku.chinaPrice && !printed ? (
+            <p className="caption">
+              Approximate China reference price (~¥{referencePrice.toLocaleString("en-US")}) from museum field notes — not a live till
+              quote.
+            </p>
+          ) : null}
           {printed ? (
             <p className="caption">
               The six-band price sheet prints ¥{printed.yuan.toLocaleString("en-US")} for {printed.label}. That figure reflects the reference
