@@ -142,8 +142,29 @@ export default async function SkuPage({ params }: PageProps) {
           price: referencePrice,
           availability: "https://schema.org/InStock",
           url: pageUrl,
+          itemCondition: "https://schema.org/NewCondition",
           description:
             "Reference China street or guide price for this bottling. The Chinese Baijiu Museum does not sell bottles.",
+          // Merchant listings (GSC) recommend these Offer fields. The museum is
+          // editorial — no retail checkout — so returns and shipping are unavailable.
+          hasMerchantReturnPolicy: {
+            "@type": "MerchantReturnPolicy",
+            applicableCountry: "CN",
+            returnPolicyCategory: "https://schema.org/MerchantReturnNotPermitted",
+          },
+          shippingDetails: {
+            "@type": "OfferShippingDetails",
+            shippingDestination: {
+              "@type": "DefinedRegion",
+              addressCountry: "CN",
+            },
+            doesNotShip: true,
+            shippingRate: {
+              "@type": "MonetaryAmount",
+              value: 0,
+              currency: "CNY",
+            },
+          },
         },
       },
       {

@@ -1,12 +1,12 @@
 import type { MetadataRoute } from "next";
-import { siteOrigin } from "@/lib/site";
+import { PRODUCTION_ORIGIN, siteOrigin } from "@/lib/site";
 
 // Resolve origin from the deploy environment, not a localhost build snapshot.
 export const dynamic = "force-dynamic";
 
 export default function robots(): MetadataRoute.Robots {
   const origin = siteOrigin();
-  const productionHost = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+  const host = new URL(origin).host;
 
   // Keep preview deployments out of the index — they show up in GSC as
   // "Discovered / Crawled – currently not indexed" noise.
@@ -28,6 +28,6 @@ export default function robots(): MetadataRoute.Robots {
       },
     ],
     sitemap: `${origin}/sitemap.xml`,
-    ...(productionHost ? { host: productionHost } : {}),
+    host: process.env.VERCEL_ENV === "production" ? new URL(PRODUCTION_ORIGIN).host : host,
   };
 }
