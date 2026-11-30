@@ -1550,6 +1550,22 @@ h1 {
   line-height: 1.42;
   color: var(--ash);
 }
+.museum-standing-score {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0 0;
+  font-size: 14px;
+  color: var(--ash);
+}
+.museum-standing-score strong {
+  font-family: var(--mono);
+  font-size: 15px;
+}
+.museum-standing .caption {
+  margin-top: 8px;
+}
 
 .gb-card {
   padding: 14px 16px;

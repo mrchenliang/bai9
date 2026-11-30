@@ -8,6 +8,15 @@ import { brandById, skuAroma, skuById, skus, skusForBrand, tierById } from "@/ca
 import { fieldNoteFor, GB_KIND_META, SHOCK_LABELS } from "@/field-notes";
 import { SITE_NAME, siteOrigin } from "@/lib/site";
 import { sheetSpot } from "@/sheet";
+import type { TierId } from "@/types";
+
+/** Curatorial standing shown on the page and used for Product review markup. */
+const MUSEUM_STANDING: Record<TierId, { rating: number; label: string }> = {
+  guoyan: { rating: 5, label: "State-table standing" },
+  mingjiu: { rating: 4, label: "Famous-liquor standing" },
+  jianiang: { rating: 4, label: "Fine-grain standing" },
+  kouliang: { rating: 3, label: "Daily-grain standing" },
+};
 
 interface PageProps {
   params: Promise<{ id: string }>;
@@ -109,6 +118,8 @@ export default async function SkuPage({ params }: PageProps) {
   const referencePriceLabel = sku.chinaPrice
     ? sku.chinaPrice
     : `~¥${referencePrice.toLocaleString("en-US")}`;
+  const standing = MUSEUM_STANDING[sku.tier];
+  const reviewBody = `${note.tableSignal} ${note.flavorTruth}`;
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -135,7 +146,36 @@ export default async function SkuPage({ params }: PageProps) {
           ...(aroma ? [{ "@type": "PropertyValue", name: "Aroma", value: `${aroma.en} (${aroma.zh})` }] : []),
           ...(tier ? [{ "@type": "PropertyValue", name: "Table Tier", value: `Tier ${tierNum} · ${tier.en} (${tier.zh})` }] : []),
           { "@type": "PropertyValue", name: "Origin", value: `${brand.placeEn}, ${brand.provinceEn}` },
+          {
+            "@type": "PropertyValue",
+            name: "Museum standing",
+            value: `${standing.rating}/5 · ${standing.label}`,
+          },
         ],
+        review: {
+          "@type": "Review",
+          name: "Chinese Baijiu Museum field note",
+          reviewBody,
+          author: {
+            "@type": "Organization",
+            name: SITE_NAME,
+            url: origin,
+          },
+          reviewRating: {
+            "@type": "Rating",
+            ratingValue: standing.rating,
+            bestRating: 5,
+            worstRating: 1,
+          },
+        },
+        aggregateRating: {
+          "@type": "AggregateRating",
+          ratingValue: standing.rating,
+          bestRating: 5,
+          worstRating: 1,
+          ratingCount: 1,
+          reviewCount: 1,
+        },
         offers: {
           "@type": "Offer",
           priceCurrency: "CNY",
@@ -235,6 +275,27 @@ export default async function SkuPage({ params }: PageProps) {
           <div className="signal-box" role="note" aria-label="Table signal">
             <span className="signal-kicker">Table Signal · 局意</span>
             <p className="signal-quote">“{note.tableSignal}”</p>
+          </div>
+
+          <div
+            className="signal-box museum-standing"
+            role="note"
+            aria-label={`Museum standing ${standing.rating} out of 5`}
+          >
+            <span className="signal-kicker">Museum Standing · 馆评</span>
+            <p className="museum-standing-score">
+              <strong>{standing.rating}/5</strong>
+              <span className="shock-dots" aria-hidden="true">
+                {[1, 2, 3, 4, 5].map((level) => (
+                  <span key={level} className={level <= standing.rating ? "dot is-on" : "dot"} />
+                ))}
+              </span>
+              <span>
+                {standing.label}
+                {tier ? ` · Tier ${tierNum} ${tier.en}` : ""}
+              </span>
+            </p>
+            <p className="caption">Editorial standing from the Chinese Baijiu Museum field note — not a shopper poll.</p>
           </div>
 
           <div className={`gb-card is-${note.gbKind} gb-inline`}>
