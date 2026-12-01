@@ -192,6 +192,8 @@ export default async function SkuPage({ params }: PageProps) {
             applicableCountry: "CN",
             returnPolicyCategory: "https://schema.org/MerchantReturnNotPermitted",
           },
+          // When doesNotShip is true, omit shippingRate — Google rejects a
+          // zero/any rate alongside doesNotShip ("Invalid value in field shippingRate").
           shippingDetails: {
             "@type": "OfferShippingDetails",
             shippingDestination: {
@@ -199,11 +201,6 @@ export default async function SkuPage({ params }: PageProps) {
               addressCountry: "CN",
             },
             doesNotShip: true,
-            shippingRate: {
-              "@type": "MonetaryAmount",
-              value: 0,
-              currency: "CNY",
-            },
           },
         },
       },
