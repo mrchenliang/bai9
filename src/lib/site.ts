@@ -1,21 +1,21 @@
-/** Public Search Console / production host for bai9.app. */
-export const PRODUCTION_ORIGIN = "https://bai9.app";
+/** Public production host — must match Vercel's primary domain (www). */
+export const PRODUCTION_ORIGIN = "https://www.bai9.app";
 
 /** Stable public origin for canonicals, sitemap, and JSON-LD. */
 export function siteOrigin(): string {
   const explicit = process.env.NEXT_PUBLIC_SITE_URL?.trim();
   if (explicit) return explicit.replace(/\/$/, "");
 
-  // Prefer the public domain over the Vercel project hostname so canonicals and
-  // Merchant listings markup match the Search Console property (bai9.app).
+  // Prefer the live www host over apex. Apex currently 308s to www, so apex
+  // canonicals/sitemap URLs show up in Search Console as redirects / 404 noise.
   if (process.env.VERCEL_ENV === "production") {
     return PRODUCTION_ORIGIN;
   }
 
   if (process.env.VERCEL_PROJECT_PRODUCTION_URL) {
     const host = process.env.VERCEL_PROJECT_PRODUCTION_URL;
-    if (host === "bai9.app" || host.endsWith(".bai9.app")) {
-      return `https://${host}`;
+    if (host === "www.bai9.app" || host === "bai9.app" || host.endsWith(".bai9.app")) {
+      return PRODUCTION_ORIGIN;
     }
     // Custom domain attached in Vercel may still report the *.vercel.app project URL.
     if (!host.endsWith(".vercel.app")) {

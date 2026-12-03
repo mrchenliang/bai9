@@ -6,6 +6,20 @@ const nextConfig: NextConfig = {
   // current URLs instead of treating old paths as soft-404 / "Crawled – not indexed".
   async redirects() {
     return [
+      // Collapse Next soft-match of /index onto homepage content
+      { source: "/index", destination: "/", permanent: true },
+      // Removed shopping directory still linked from old crawls / nav
+      { source: "/shops", destination: "/houses", permanent: true },
+      { source: "/shops/:path*", destination: "/houses", permanent: true },
+      { source: "/shop", destination: "/houses", permanent: true },
+      { source: "/shop/:path*", destination: "/houses", permanent: true },
+      // Bare collection indexes that 404 without a listing page
+      { source: "/brand", destination: "/houses", permanent: true },
+      { source: "/sku", destination: "/tiers", permanent: true },
+      // Passport card share URLs no longer exist as standalone pages
+      { source: "/passport/share", destination: "/passport", permanent: true },
+      { source: "/passport/card", destination: "/passport", permanent: true },
+      // Legacy route renames
       { source: "/brands", destination: "/houses", permanent: true },
       { source: "/brands/:path*", destination: "/houses", permanent: true },
       { source: "/banquets", destination: "/guide", permanent: true },
