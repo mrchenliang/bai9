@@ -6,6 +6,20 @@ const nextConfig: NextConfig = {
   // current URLs instead of treating old paths as soft-404 / "Crawled – not indexed".
   async redirects() {
     return [
+      // Production *.vercel.app aliases duplicate the custom domain — send them to
+      // www so Google does not index a second host alongside the sitemap.
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "bai9.vercel.app" }],
+        destination: "https://www.bai9.app/:path*",
+        permanent: true,
+      },
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "jiu.vercel.app" }],
+        destination: "https://www.bai9.app/:path*",
+        permanent: true,
+      },
       // Collapse Next soft-match of /index onto homepage content
       { source: "/index", destination: "/", permanent: true },
       // Removed shopping directory still linked from old crawls / nav
@@ -41,6 +55,11 @@ const nextConfig: NextConfig = {
       {
         source: "/api/:path*",
         headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+      },
+      // Keep sitemap responses cacheable at the edge so crawlers see a stable file.
+      {
+        source: "/sitemap.xml",
+        headers: [{ key: "Cache-Control", value: "public, s-maxage=3600, stale-while-revalidate=86400" }],
       },
     ];
   },
