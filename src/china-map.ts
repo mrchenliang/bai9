@@ -45,6 +45,7 @@ const SVG_TO_ATLAS_ID: Record<string, string> = {
   tianjin: "tianjin",
   "xinjiang-uygur": "xinjiang",
   yunnan: "yunnan",
+  zhejiang: "zhejiang",
   taiwan: "taiwan",
 };
 
@@ -60,6 +61,7 @@ export const PROVINCE_PINS: Record<string, ProvincePinCoords> = {
   shandong: { x: 572, y: 312, dx: 8, dy: -2, tier: "major" },
   anhui: { x: 548, y: 379, dx: -6, dy: 4, tier: "major" },
   jiangsu: { x: 582, y: 356, dx: 18, dy: -4, tier: "major" },
+  zhejiang: { x: 590, y: 416, dx: 16, dy: 0, tier: "regional" },
   jiangxi: { x: 536, y: 442, tier: "major" },
   fujian: { x: 568, y: 468, tier: "regional" },
   taiwan: { x: 614, y: 492, dx: 18, dy: 4, tier: "major" },

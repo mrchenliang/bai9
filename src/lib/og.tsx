@@ -177,6 +177,21 @@ const SERVER_BRAND_CRESTS: Record<string, BrandCrest> = {
   quanxing: { glyph: "全", bg: "#991b1b", fg: "#ffffff", accent: "#fbbf24" },
   shuanggou: { glyph: "双", bg: "#1d4ed8", fg: "#ffffff", accent: "#93c5fd" },
   yingjia: { glyph: "迎", bg: "#065f46", fg: "#fef3c7", accent: "#fbbf24" },
+  mingriver: { glyph: "明", bg: "#881337", fg: "#fef3c7", accent: "#fbbf24" },
+  jinsha: { glyph: "沙", bg: "#7f1d1d", fg: "#fef3c7", accent: "#eab308" },
+  yangshao: { glyph: "陶", bg: "#9a3412", fg: "#ffedd5", accent: "#fb923c" },
+  kinmen: { glyph: "金", bg: "#dc2626", fg: "#fef08a", accent: "#fbbf24" },
+  jinhui: { glyph: "徽", bg: "#7c2d12", fg: "#fef3c7", accent: "#eab308" },
+  lidu: { glyph: "渡", bg: "#78350f", fg: "#fef3c7", accent: "#d97706" },
+  danquan: { glyph: "丹", bg: "#991b1b", fg: "#fef3c7", accent: "#f59e0b" },
+  tianyoude: { glyph: "青", bg: "#0369a1", fg: "#f0f9ff", accent: "#7dd3fc" },
+  beidacang: { glyph: "仓", bg: "#991b1b", fg: "#fef3c7", accent: "#f59e0b" },
+  jinzhongzi: { glyph: "种", bg: "#92400e", fg: "#fef3c7", accent: "#fbbf24" },
+  jiujiang: { glyph: "江", bg: "#0f766e", fg: "#fef9c3", accent: "#5eead4" },
+  daohuaxiang: { glyph: "稻", bg: "#b91c1c", fg: "#fef08a", accent: "#f59e0b" },
+  yunmen: { glyph: "门", bg: "#7f1d1d", fg: "#fef3c7", accent: "#d97706" },
+  tanjiu: { glyph: "潭", bg: "#6b21a8", fg: "#fef3c7", accent: "#f59e0b" },
+  dukang: { glyph: "杜", bg: "#78350f", fg: "#fef3c7", accent: "#d97706" },
 };
 
 const AROMA_CREST_FALLBACK: Record<string, Omit<BrandCrest, "glyph">> = {
