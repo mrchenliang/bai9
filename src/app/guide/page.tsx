@@ -82,7 +82,7 @@ export default function GuidePage() {
             name: "How can I avoid low-grade or gimmick baijiu when buying a gift?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Check the GB/T standard code on the back label to verify pure solid-state grain fermentation (such as GB/T 26760 for sauce aroma or GB/T 10781.1 for strong aroma) and stick to core flagship lines from established houses rather than obscure sub-labels.",
+              text: "Check the GB/T standard code on the back label to verify pure solid-state grain fermentation (such as GB/T 10781.4 / formerly GB/T 26760 for sauce aroma, or GB/T 10781.1 for strong aroma) and stick to core flagship lines from established houses rather than obscure sub-labels.",
             },
           },
         ],

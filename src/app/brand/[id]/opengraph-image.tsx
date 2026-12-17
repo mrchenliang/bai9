@@ -41,10 +41,11 @@ export default async function BrandOpenGraphImage({
   const aroma = aromaById(brand.aroma);
   const profile = houseProfiles[brand.id];
   const crest = brandCrestFor(brand.id, brand.nameZh, brand.aroma);
-  const bottles = skusForBrand(brand.id).filter((s) => Boolean(s.image));
+  const allBottles = skusForBrand(brand.id);
+  const bottles = allBottles.filter((s) => Boolean(s.image));
   const featured = bottles.slice(0, 3);
 
-  const cjkChars = `${SITE_NAME_ZH}${brand.nameZh}${brand.distilleryZh}${brand.provinceZh}${aroma?.zh ?? ""}${crest.glyph}国家名酒酒厂档案`;
+  const cjkChars = `${SITE_NAME_ZH}${brand.nameZh}${brand.distilleryZh}${brand.provinceZh}${aroma?.zh ?? ""}${crest.glyph}${allBottles.map((s) => s.nameZh).join("")}国家名酒酒厂档案代表酒款`;
 
   const [typo, imgs] = await Promise.all([
     loadMuseumOgFonts(cjkChars),
@@ -187,7 +188,7 @@ export default async function BrandOpenGraphImage({
                     display: "flex",
                   }}
                 >
-                  {`${bottles.length} ${bottles.length === 1 ? "specimen" : "specimens"}`}
+                  {`${allBottles.length} ${allBottles.length === 1 ? "specimen" : "specimens"}`}
                 </div>
                 {brand.medals.length > 0 ? (
                   <div
@@ -237,17 +238,82 @@ export default async function BrandOpenGraphImage({
             </div>
           </div>
 
-          {/* Right column: Studio bottle showcase */}
+          {/* Right column: Studio bottle showcase or typographic archive plaque */}
           <div
             style={{
-              width: gallery.length === 1 ? 470 : 500,
+              width: gallery.length <= 1 ? 470 : 500,
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
               gap: 14,
             }}
           >
-            {gallery.length === 1 ? (
+            {gallery.length === 0 ? (
+              <div
+                style={{
+                  width: 468,
+                  height: 546,
+                  borderRadius: 28,
+                  background: "linear-gradient(160deg, #ffffff 0%, #f5f0e7 100%)",
+                  border: "1px solid rgba(17,17,17,0.1)",
+                  boxShadow: "0 22px 48px rgba(17,17,17,0.11)",
+                  padding: "36px 34px",
+                  display: "flex",
+                  flexDirection: "column",
+                  justifyContent: "space-between",
+                }}
+              >
+                <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+                  <span style={{ fontSize: 13, letterSpacing: "0.14em", color: "#8c8378", fontFamily: fontBold }}>
+                    ARCHIVED SPECIMENS
+                  </span>
+                  <span style={{ fontSize: 16, fontFamily: fontCjk, color: "#c81e1e" }}>代表酒款</span>
+                </div>
+                <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 18 }}>
+                  <div
+                    style={{
+                      width: 120,
+                      height: 120,
+                      borderRadius: 30,
+                      background: crest.bg,
+                      color: crest.fg,
+                      border: `3px solid ${crest.accent}`,
+                      display: "flex",
+                      alignItems: "center",
+                      justifyContent: "center",
+                      fontSize: 62,
+                      fontFamily: fontCjk,
+                      boxShadow: "0 16px 34px rgba(17,17,17,0.16)",
+                    }}
+                  >
+                    {crest.glyph}
+                  </div>
+                  <div style={{ fontSize: 30, fontFamily: fontCjk, color: "#151413" }}>{brand.distilleryZh}</div>
+                </div>
+                <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+                  {allBottles.slice(0, 3).map((sku) => (
+                    <div
+                      key={sku.id}
+                      style={{
+                        background: "#ffffff",
+                        border: "1px solid rgba(17,17,17,0.08)",
+                        borderRadius: 12,
+                        padding: "10px 14px",
+                        display: "flex",
+                        justifyContent: "space-between",
+                        alignItems: "baseline",
+                        gap: 10,
+                      }}
+                    >
+                      <span style={{ fontSize: 17, fontFamily: fontSemiBold, color: "#151413" }}>
+                        {sku.nameEn.length > 26 ? `${sku.nameEn.slice(0, 24)}…` : sku.nameEn}
+                      </span>
+                      <span style={{ fontSize: 17, fontFamily: fontCjk, color: "#7a7369" }}>{sku.nameZh}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            ) : gallery.length === 1 ? (
               <div
                 style={{
                   width: 468,

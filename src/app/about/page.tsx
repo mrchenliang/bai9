@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
-import { creditById, creditUrl, moutaiNotice, priceBoard, skus } from "@/catalog";
+import { brands, creditById, creditUrl, moutaiNotice, priceBoard, skus } from "@/catalog";
 import { BaijiuOrigins } from "@/components/baijiu-origins";
 import { SITE_NAME, siteOrigin } from "@/lib/site";
+import { provincesAtlas, totalRegionalHouses } from "@/provinces";
 
 const ABOUT_TITLE = "About Baijiu & Archive Notes (白酒溯源与档案说明)";
 const ABOUT_OG_TITLE = "Origins of Baijiu · 白酒溯源与档案";
@@ -43,6 +44,8 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
   const creditedSkus = skus.filter((sku) => sku.creditId);
+  const studioPlateCount = skus.filter((sku) => Boolean(sku.image)).length;
+  const typographicPlateCount = skus.length - studioPlateCount;
   const origin = siteOrigin();
   const pageUrl = `${origin}/about`;
 
@@ -116,11 +119,20 @@ export default function AboutPage() {
           tray stays strictly in your browser.
         </p>
         <p>
-          China street prices dated 23 November 2026 come from{" "}
+          China street prices dated {priceBoard.asOf} come from{" "}
           <a href={priceBoard.sourceUrl}>{priceBoard.sourceName}</a>. {priceBoard.method} That morning in China was the
           evening of {priceBoard.toronto}. The Flying Fairy (飞天茅台) i-Moutai price is the company’s own{" "}
           <a href={moutaiNotice.url}>{moutaiNotice.label}</a>. Yuan figures dated 9 November 2024 are shelf tickets
           visible in historical reference photographs rather than that national sample.
+        </p>
+        <p>
+          National standard codes follow China’s unified <code>GB/T 10781</code> series and current TC358 terminology:
+          solid-state sauce aroma transitioned from <code>GB/T 26760</code> to <code>GB/T 10781.4-2024</code> (effective
+          1 June 2025; Moutai town GI remains <code>GB/T 18356</code>), while mixed aroma (<code>GB/T 10781.8</code>),
+          sesame aroma (<code>GB/T 10781.9</code>), and fuyu aroma (<code>GB/T 10781.11</code>) replaced their legacy
+          standalone codes in 2022. Under <code>GB/T 15109-2021</code>, grain-plus-additive blends such as classic
+          Niulanshan Bai Niu Er are classified as flavored prepared liquor (<code>调香白酒</code>) rather than pure
+          solid-state baijiu.
         </p>
         <p>
           National Famous Liquor (国家名酒) years follow China’s five state-run tastings: four liquors in Beijing in
@@ -129,8 +141,9 @@ export default function AboutPage() {
           for each tasting; modern bottlings are often lower in ABV.
         </p>
         <p>
-          The China Baijiu Map surveys over 140 local Chinese distilleries grouped by province and region,
-          with cross-links to full dossiers wherever a house is held in the main collection.
+          The China Baijiu Map surveys {totalRegionalHouses} regional Chinese distilleries across {provincesAtlas.length}{" "}
+          provinces and regions, with cross-links to full dossiers for all {brands.length} houses held in the main
+          collection.
         </p>
       </div>
       <h2 className="section-label">Photographs · 摄影说明</h2>
@@ -150,10 +163,9 @@ export default function AboutPage() {
       ) : (
         <div className="prose">
           <p>
-            All {skus.length} bottle plates in this archive use uniform 1:1 studio photographs shot upright on a soft
-            off-white gallery backdrop (#f6f6f8) with diffused lighting and subtle contact shadow, so bottles across
-            tiers, price bands, and banquet guides can be compared side by side without shelf clutter or mismatched
-            aspect ratios.
+            {typographicPlateCount === 0
+              ? `All ${skus.length} bottle plates in this archive use uniform 1:1 studio photographs shot upright on a soft off-white gallery backdrop (#f6f6f8) with diffused lighting and subtle contact shadow, so bottles across tiers, price bands, and banquet guides can be compared side by side without shelf clutter or mismatched aspect ratios.`
+              : `Of the ${skus.length} bottle specimens in this archive, ${studioPlateCount} use uniform 1:1 studio photographs shot upright on a soft off-white gallery backdrop (#f6f6f8) with diffused lighting and subtle contact shadow, while ${typographicPlateCount} recent additions use typographic archival plates.`}
           </p>
         </div>
       )}

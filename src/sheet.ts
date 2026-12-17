@@ -5,10 +5,10 @@ export interface SheetSpot {
 }
 
 export const sheetNote =
-  "The yuan figures are the ones printed on this price-band sheet. They are round guide numbers. They are not the 23 November 2026 Sina street averages kept on each bottle.";
+  "The yuan figures are the ones printed on this price-band sheet. They are round guide numbers. They are not the 17 December 2026 Sina street averages kept on each bottle.";
 
 export const sheetNoteZh =
-  "这些元数是这张价格带上印的整数。不是每瓶酒上留着的2026年11月23日新浪街价。";
+  "这些元数是这张价格带上印的整数。不是每瓶酒上留着的2026年12月17日新浪街价。";
 
 export const priceSheet: SheetSpot[][] = [
   [

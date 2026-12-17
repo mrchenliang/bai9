@@ -50,7 +50,7 @@ export const REGIONS: RegionMeta[] = [
     id: "east",
     en: "East",
     zh: "华东",
-    provincesSummary: "Shandong, Anhui, Jiangsu, Jiangxi, Fujian, Taiwan",
+    provincesSummary: "Shandong, Anhui, Jiangsu, Zhejiang, Jiangxi, Fujian, Taiwan",
     tableRule:
       "Exact hierarchy and formal etiquette rule East China: Shandong enforces strict seating (主陪 faces the door; wait for the host to lift), Jiangsu speaks in Blue Classic tiers, and Anhui expects local Gujing or Kouzijiao.",
   },
@@ -108,7 +108,8 @@ export const provincesAtlas: ProvinceEntry[] = [
       { nameZh: "江口醇", nameEn: "Jiangkouchun", aromaZh: "浓香型", aromaEn: "Strong", aromaGroup: "nong", cityZh: "平昌", cityEn: "Pingchang" },
       { nameZh: "沱牌曲酒", nameEn: "Tuopai Qujiu", aromaZh: "浓香型", aromaEn: "Strong", aromaGroup: "nong", cityZh: "射洪", cityEn: "Shehong", brandId: "shede" },
       { nameZh: "小角楼", nameEn: "Xiaojiaolou", aromaZh: "浓香型", aromaEn: "Strong", aromaGroup: "nong", cityZh: "巴中", cityEn: "Bazhong" },
-      { nameZh: "潭酒", nameEn: "Tanjiu", aromaZh: "酱香型", aromaEn: "Sauce", aromaGroup: "jiang", cityZh: "古蔺", cityEn: "Gulin" },
+      { nameZh: "潭酒", nameEn: "Tanjiu", aromaZh: "酱香型", aromaEn: "Sauce", aromaGroup: "jiang", cityZh: "古蔺", cityEn: "Gulin", brandId: "tanjiu" },
+      { nameZh: "丰谷酒", nameEn: "Fenggu", aromaZh: "浓香型", aromaEn: "Strong", aromaGroup: "nong", cityZh: "绵阳", cityEn: "Mianyang" },
     ],
   },
   {
@@ -124,14 +125,15 @@ export const provincesAtlas: ProvinceEntry[] = [
       { nameZh: "珍酒", nameEn: "Zhenjiu", aromaZh: "酱香型", aromaEn: "Sauce", aromaGroup: "jiang", cityZh: "遵义", cityEn: "Zunyi", brandId: "zhenjiu" },
       { nameZh: "董酒", nameEn: "Dongjiu", aromaZh: "董香型", aromaEn: "Dong / Herbal", aromaGroup: "other", cityZh: "遵义", cityEn: "Zunyi", brandId: "dongjiu" },
       { nameZh: "赖茅", nameEn: "Laimao", aromaZh: "酱香型", aromaEn: "Sauce", aromaGroup: "jiang", cityZh: "仁怀", cityEn: "Renhuai", brandId: "moutai" },
-      { nameZh: "金沙", nameEn: "Jinsha", aromaZh: "酱香型", aromaEn: "Sauce", aromaGroup: "jiang", cityZh: "金沙", cityEn: "Jinsha" },
+      { nameZh: "金沙", nameEn: "Jinsha", aromaZh: "酱香型", aromaEn: "Sauce", aromaGroup: "jiang", cityZh: "金沙", cityEn: "Jinsha", brandId: "jinsha" },
       { nameZh: "鸭溪窖", nameEn: "Yaxijiao", aromaZh: "浓香型", aromaEn: "Strong", aromaGroup: "nong", cityZh: "遵义", cityEn: "Zunyi" },
       { nameZh: "习酒", nameEn: "Xijiu", aromaZh: "酱香型", aromaEn: "Sauce", aromaGroup: "jiang", cityZh: "习水", cityEn: "Xishui", brandId: "xijiu" },
-      { nameZh: "习水大曲", nameEn: "Xishui Daqu", aromaZh: "酱香型", aromaEn: "Sauce", aromaGroup: "jiang", cityZh: "习水", cityEn: "Xishui", brandId: "xijiu" },
+      { nameZh: "习水大曲", nameEn: "Xishui Daqu", aromaZh: "浓香型", aromaEn: "Strong", aromaGroup: "nong", cityZh: "习水", cityEn: "Xishui", brandId: "xijiu" },
       { nameZh: "安酒", nameEn: "Anjiu", aromaZh: "酱香型", aromaEn: "Sauce", aromaGroup: "jiang", cityZh: "安顺 · 习水", cityEn: "Anshun / Xishui" },
       { nameZh: "筑春酒", nameEn: "Zhuchun", aromaZh: "酱香型", aromaEn: "Sauce", aromaGroup: "jiang", cityZh: "贵阳", cityEn: "Guiyang" },
-      { nameZh: "贵州醇", nameEn: "Guizhouchun", aromaZh: "酱香型", aromaEn: "Sauce", aromaGroup: "jiang", cityZh: "兴义", cityEn: "Xingyi" },
+      { nameZh: "贵州醇", nameEn: "Guizhouchun", aromaZh: "浓香 / 酱香", aromaEn: "Strong / Sauce", aromaGroup: "nong", cityZh: "兴义", cityEn: "Xingyi" },
       { nameZh: "平坝窖酒", nameEn: "Pingba Jiaojiu", aromaZh: "浓香型", aromaEn: "Strong", aromaGroup: "nong", cityZh: "平坝", cityEn: "Pingba" },
+      { nameZh: "钓鱼台", nameEn: "Diaoyutai", aromaZh: "酱香型", aromaEn: "Sauce", aromaGroup: "jiang", cityZh: "仁怀", cityEn: "Renhuai" },
     ],
   },
   {
@@ -158,6 +160,7 @@ export const provincesAtlas: ProvinceEntry[] = [
     regionZh: "西南",
     houses: [
       { nameZh: "玉林泉酒", nameEn: "Yulinquan", aromaZh: "清香型", aromaEn: "Light", aromaGroup: "qing", cityZh: "玉溪", cityEn: "Yuxi" },
+      { nameZh: "鹤庆乾酒", nameEn: "Heqing Qianjiu", aromaZh: "小曲清香型", aromaEn: "Small-Qu Light", aromaGroup: "qing", cityZh: "大理鹤庆", cityEn: "Heqing, Dali" },
     ],
   },
   {
@@ -168,9 +171,9 @@ export const provincesAtlas: ProvinceEntry[] = [
     regionEn: "Central",
     regionZh: "华中",
     houses: [
-      { nameZh: "仰韶", nameEn: "Yangshao", aromaZh: "浓香 / 陶融香", aromaEn: "Strong / Taorong", aromaGroup: "nong", cityZh: "渑池", cityEn: "Mianchi" },
+      { nameZh: "仰韶", nameEn: "Yangshao", aromaZh: "陶融香 / 兼香", aromaEn: "Taorong / Mixed", aromaGroup: "jian", cityZh: "渑池", cityEn: "Mianchi", brandId: "yangshao" },
       { nameZh: "宝丰", nameEn: "Baofeng", aromaZh: "清香型", aromaEn: "Light", aromaGroup: "qing", cityZh: "宝丰", cityEn: "Baofeng", brandId: "baofeng" },
-      { nameZh: "杜康", nameEn: "Dukang", aromaZh: "浓香型", aromaEn: "Strong", aromaGroup: "nong", cityZh: "伊川", cityEn: "Yichuan" },
+      { nameZh: "杜康", nameEn: "Dukang", aromaZh: "浓香型", aromaEn: "Strong", aromaGroup: "nong", cityZh: "伊川", cityEn: "Yichuan", brandId: "dukang" },
       { nameZh: "皇沟", nameEn: "Huanggou", aromaZh: "浓香型", aromaEn: "Strong", aromaGroup: "nong", cityZh: "商丘", cityEn: "Shangqiu" },
       { nameZh: "宋河", nameEn: "Songhe", aromaZh: "浓香型", aromaEn: "Strong", aromaGroup: "nong", cityZh: "鹿邑", cityEn: "Luyi", brandId: "songhe" },
       { nameZh: "林河酒", nameEn: "Linhe", aromaZh: "浓香型", aromaEn: "Strong", aromaGroup: "nong", cityZh: "商丘", cityEn: "Shangqiu" },
@@ -209,7 +212,7 @@ export const provincesAtlas: ProvinceEntry[] = [
       { nameZh: "白云边", nameEn: "Baiyunbian", aromaZh: "兼香型", aromaEn: "Mixed", aromaGroup: "jian", cityZh: "荆州松滋", cityEn: "Songzi, Jingzhou", brandId: "baiyunbian" },
       { nameZh: "黄鹤楼", nameEn: "Huanghelou", aromaZh: "清香型", aromaEn: "Light", aromaGroup: "qing", cityZh: "武汉", cityEn: "Wuhan", brandId: "huanghelou" },
       { nameZh: "枝江大曲", nameEn: "Zhijiang Daqu", aromaZh: "浓香型", aromaEn: "Strong", aromaGroup: "nong", cityZh: "枝江", cityEn: "Zhijiang" },
-      { nameZh: "稻花香", nameEn: "Daohuaxiang", aromaZh: "浓香型", aromaEn: "Strong", aromaGroup: "nong", cityZh: "宜昌", cityEn: "Yichang" },
+      { nameZh: "稻花香", nameEn: "Daohuaxiang", aromaZh: "浓香型", aromaEn: "Strong", aromaGroup: "nong", cityZh: "宜昌", cityEn: "Yichang", brandId: "daohuaxiang" },
       { nameZh: "石花", nameEn: "Shihua", aromaZh: "清香 / 酱香", aromaEn: "Light / Sauce", aromaGroup: "qing", cityZh: "襄阳", cityEn: "Xiangyang" },
     ],
   },
@@ -225,7 +228,7 @@ export const provincesAtlas: ProvinceEntry[] = [
       { nameZh: "兰陵", nameEn: "Lanling", aromaZh: "浓香型", aromaEn: "Strong", aromaGroup: "nong", cityZh: "临沂", cityEn: "Linyi" },
       { nameZh: "景芝", nameEn: "Jingzhi", aromaZh: "芝麻香", aromaEn: "Sesame", aromaGroup: "other", cityZh: "潍坊", cityEn: "Weifang", brandId: "jingzhi" },
       { nameZh: "琅琊台", nameEn: "Langyatai", aromaZh: "浓香型", aromaEn: "Strong", aromaGroup: "nong", cityZh: "青岛", cityEn: "Qingdao" },
-      { nameZh: "云门酱酒", nameEn: "Yunmen", aromaZh: "酱香型", aromaEn: "Sauce", aromaGroup: "jiang", cityZh: "青州", cityEn: "Qingzhou" },
+      { nameZh: "云门酱酒", nameEn: "Yunmen", aromaZh: "酱香型", aromaEn: "Sauce", aromaGroup: "jiang", cityZh: "青州", cityEn: "Qingzhou", brandId: "yunmen" },
       { nameZh: "孔府家", nameEn: "Kongfujia", aromaZh: "浓香型", aromaEn: "Strong", aromaGroup: "nong", cityZh: "曲阜", cityEn: "Qufu" },
       { nameZh: "花冠", nameEn: "Huaguan", aromaZh: "浓香型", aromaEn: "Strong", aromaGroup: "nong", cityZh: "菏泽", cityEn: "Heze" },
       { nameZh: "扳倒井", nameEn: "Bandaojing", aromaZh: "浓香型", aromaEn: "Strong", aromaGroup: "nong", cityZh: "淄博", cityEn: "Zibo" },
@@ -245,7 +248,7 @@ export const provincesAtlas: ProvinceEntry[] = [
       { nameZh: "口子窖", nameEn: "Kouzijiao", aromaZh: "兼香型", aromaEn: "Mixed", aromaGroup: "jian", cityZh: "淮北", cityEn: "Huaibei", brandId: "kouzi" },
       { nameZh: "皖酒", nameEn: "Wanjiu", aromaZh: "浓香型", aromaEn: "Strong", aromaGroup: "nong", cityZh: "亳州", cityEn: "Bozhou" },
       { nameZh: "迎驾贡酒", nameEn: "Yingjia Gongjiu", aromaZh: "浓香型", aromaEn: "Strong", aromaGroup: "nong", cityZh: "六安", cityEn: "Lu’an", brandId: "yingjia" },
-      { nameZh: "金种子", nameEn: "Golden Seed", aromaZh: "浓香型", aromaEn: "Strong", aromaGroup: "nong", cityZh: "阜阳", cityEn: "Fuyang" },
+      { nameZh: "金种子", nameEn: "Golden Seed", aromaZh: "馥合香 / 浓香", aromaEn: "Fuhexiang / Strong", aromaGroup: "jian", cityZh: "阜阳", cityEn: "Fuyang", brandId: "jinzhongzi" },
       { nameZh: "宣酒", nameEn: "Xuanjiu", aromaZh: "芝麻 / 浓香", aromaEn: "Sesame / Strong", aromaGroup: "other", cityZh: "宣城", cityEn: "Xuancheng" },
     ],
   },
@@ -266,6 +269,18 @@ export const provincesAtlas: ProvinceEntry[] = [
     ],
   },
   {
+    id: "zhejiang",
+    nameZh: "浙江省",
+    nameEn: "Zhejiang",
+    region: "east",
+    regionEn: "East",
+    regionZh: "华东",
+    houses: [
+      { nameZh: "同山烧", nameEn: "Tongshanshao", aromaZh: "清香型", aromaEn: "Light (Sorghum)", aromaGroup: "qing", cityZh: "绍兴诸暨", cityEn: "Zhuji, Shaoxing" },
+      { nameZh: "严东关五加皮酒", nameEn: "Yandongguan Wujiapi", aromaZh: "配制 / 露酒", aromaEn: "Herbal / Prepared", aromaGroup: "other", cityZh: "杭州建德", cityEn: "Jiande, Hangzhou" },
+    ],
+  },
+  {
     id: "jiangxi",
     nameZh: "江西省",
     nameEn: "Jiangxi",
@@ -275,7 +290,7 @@ export const provincesAtlas: ProvinceEntry[] = [
     houses: [
       { nameZh: "四特酒", nameEn: "Site", aromaZh: "特香型", aromaEn: "Te", aromaGroup: "other", cityZh: "宜春樟树", cityEn: "Zhangshu, Yichun", brandId: "site" },
       { nameZh: "牛头酒", nameEn: "Niutou", aromaZh: "酱香型", aromaEn: "Sauce", aromaGroup: "jiang", cityZh: "永修", cityEn: "Yongxiu" },
-      { nameZh: "李渡酒", nameEn: "Lidu", aromaZh: "特香 / 兼香", aromaEn: "Te / Mixed", aromaGroup: "jian", cityZh: "进贤", cityEn: "Jinxian" },
+      { nameZh: "李渡酒", nameEn: "Lidu", aromaZh: "兼香 / 特香", aromaEn: "Mixed / Te", aromaGroup: "jian", cityZh: "进贤", cityEn: "Jinxian", brandId: "lidu" },
     ],
   },
   {
@@ -297,7 +312,7 @@ export const provincesAtlas: ProvinceEntry[] = [
     regionEn: "East",
     regionZh: "华东",
     houses: [
-      { nameZh: "金门高粱酒", nameEn: "Kinmen Kaoliang", aromaZh: "清香型", aromaEn: "Light", aromaGroup: "qing", cityZh: "金门", cityEn: "Kinmen" },
+      { nameZh: "金门高粱酒", nameEn: "Kinmen Kaoliang", aromaZh: "清香型", aromaEn: "Light", aromaGroup: "qing", cityZh: "金门", cityEn: "Kinmen", brandId: "kinmen" },
       { nameZh: "八八坑道高粱酒", nameEn: "Tunnel 88 Kaoliang", aromaZh: "清香型", aromaEn: "Light", aromaGroup: "qing", cityZh: "马祖", cityEn: "Matsu" },
     ],
   },
@@ -401,7 +416,7 @@ export const provincesAtlas: ProvinceEntry[] = [
     houses: [
       { nameZh: "陇南春", nameEn: "Longnanchun", aromaZh: "浓香型", aromaEn: "Strong", aromaGroup: "nong", cityZh: "徽县", cityEn: "Huixian" },
       { nameZh: "滨河九粮液", nameEn: "Binhe Jiuliangye", aromaZh: "九粮香", aromaEn: "Nine-Grain", aromaGroup: "other", cityZh: "张掖", cityEn: "Zhangye" },
-      { nameZh: "金徽", nameEn: "Jinhui", aromaZh: "浓香型", aromaEn: "Strong", aromaGroup: "nong", cityZh: "陇南", cityEn: "Longnan" },
+      { nameZh: "金徽", nameEn: "Jinhui", aromaZh: "浓香型", aromaEn: "Strong", aromaGroup: "nong", cityZh: "陇南", cityEn: "Longnan", brandId: "jinhui" },
       { nameZh: "红川", nameEn: "Hongchuan", aromaZh: "浓香型", aromaEn: "Strong", aromaGroup: "nong", cityZh: "成县", cityEn: "Chengxian" },
       { nameZh: "古河州", nameEn: "Guhezhou", aromaZh: "浓香型", aromaEn: "Strong", aromaGroup: "nong", cityZh: "临夏", cityEn: "Linxia" },
       { nameZh: "皇台酒", nameEn: "Huangtai", aromaZh: "浓香型", aromaEn: "Strong", aromaGroup: "nong", cityZh: "武威", cityEn: "Wuwei" },
@@ -416,8 +431,8 @@ export const provincesAtlas: ProvinceEntry[] = [
     regionEn: "Northwest",
     regionZh: "西北",
     houses: [
-      { nameZh: "互助头曲", nameEn: "Huzhu Touqu", aromaZh: "清香型", aromaEn: "Light", aromaGroup: "qing", cityZh: "互助", cityEn: "Huzhu" },
-      { nameZh: "天佑德青稞酒", nameEn: "Tianyoude Highland Barley", aromaZh: "清香型", aromaEn: "Light", aromaGroup: "qing", cityZh: "互助", cityEn: "Huzhu" },
+      { nameZh: "互助头曲", nameEn: "Huzhu Touqu", aromaZh: "清香型", aromaEn: "Light", aromaGroup: "qing", cityZh: "互助", cityEn: "Huzhu", brandId: "tianyoude" },
+      { nameZh: "天佑德青稞酒", nameEn: "Tianyoude Highland Barley", aromaZh: "清香型", aromaEn: "Light", aromaGroup: "qing", cityZh: "互助", cityEn: "Huzhu", brandId: "tianyoude" },
     ],
   },
   {
@@ -440,7 +455,7 @@ export const provincesAtlas: ProvinceEntry[] = [
     regionZh: "东北",
     houses: [
       { nameZh: "北大荒", nameEn: "Beidahuang", aromaZh: "浓香型", aromaEn: "Strong", aromaGroup: "nong", cityZh: "哈尔滨", cityEn: "Harbin" },
-      { nameZh: "北大仓", nameEn: "Beidacang", aromaZh: "酱香型", aromaEn: "Sauce", aromaGroup: "jiang", cityZh: "齐齐哈尔", cityEn: "Qiqihar" },
+      { nameZh: "北大仓", nameEn: "Beidacang", aromaZh: "酱香型", aromaEn: "Sauce", aromaGroup: "jiang", cityZh: "齐齐哈尔", cityEn: "Qiqihar", brandId: "beidacang" },
       { nameZh: "老村长", nameEn: "Laocunzhang", aromaZh: "浓香型", aromaEn: "Strong", aromaGroup: "nong", cityZh: "哈尔滨", cityEn: "Harbin" },
       { nameZh: "玉泉酒", nameEn: "Yuquan", aromaZh: "兼香型", aromaEn: "Mixed", aromaGroup: "jian", cityZh: "哈尔滨", cityEn: "Harbin" },
       { nameZh: "黑土地", nameEn: "Heitudi", aromaZh: "浓香型", aromaEn: "Strong", aromaGroup: "nong", cityZh: "齐齐哈尔", cityEn: "Qiqihar" },
@@ -488,7 +503,7 @@ export const provincesAtlas: ProvinceEntry[] = [
     houses: [
       { nameZh: "玉冰烧", nameEn: "Yuk Bing Siu", aromaZh: "豉香型", aromaEn: "Chi (Rice-fat)", aromaGroup: "chi", cityZh: "佛山石湾", cityEn: "Shiwan, Foshan", brandId: "yukbing" },
       { nameZh: "飞霞液", nameEn: "Feixiaye", aromaZh: "酱香型", aromaEn: "Sauce", aromaGroup: "jiang", cityZh: "清远", cityEn: "Qingyuan" },
-      { nameZh: "九江双蒸酒", nameEn: "Jiujiang Shuangzheng", aromaZh: "豉香型", aromaEn: "Chi (Rice-fat)", aromaGroup: "chi", cityZh: "佛山九江", cityEn: "Jiujiang, Foshan" },
+      { nameZh: "九江双蒸酒", nameEn: "Jiujiang Shuangzheng", aromaZh: "豉香型", aromaEn: "Chi (Rice-fat)", aromaGroup: "chi", cityZh: "佛山九江", cityEn: "Jiujiang, Foshan", brandId: "jiujiang" },
       { nameZh: "长乐烧酒", nameEn: "Changle Shaojiu", aromaZh: "米香型", aromaEn: "Rice", aromaGroup: "mi", cityZh: "梅州五华", cityEn: "Wuhua, Meizhou" },
     ],
   },
@@ -501,7 +516,7 @@ export const provincesAtlas: ProvinceEntry[] = [
     regionZh: "华南",
     houses: [
       { nameZh: "桂林三花酒", nameEn: "Guilin Sanhua", aromaZh: "米香型", aromaEn: "Rice", aromaGroup: "mi", cityZh: "桂林", cityEn: "Guilin", brandId: "sanhua" },
-      { nameZh: "丹泉酒", nameEn: "Danquan", aromaZh: "酱香型", aromaEn: "Sauce", aromaGroup: "jiang", cityZh: "河池南丹", cityEn: "Nandan, Hechi" },
+      { nameZh: "丹泉酒", nameEn: "Danquan", aromaZh: "酱香型", aromaEn: "Sauce", aromaGroup: "jiang", cityZh: "河池南丹", cityEn: "Nandan, Hechi", brandId: "danquan" },
       { nameZh: "湘山", nameEn: "Xiangshan", aromaZh: "米香型", aromaEn: "Rice", aromaGroup: "mi", cityZh: "桂林全州", cityEn: "Quanzhou, Guilin" },
     ],
   },
@@ -606,6 +621,14 @@ export const provinceLocalLore: Record<string, ProvinceLocalLore> = {
     localPairing: "Yangzhou lion’s head meatballs, salted duck & hairy crab",
     mapBrandZh: "洋河",
     flagshipIndex: 1,
+  },
+  zhejiang: {
+    localTitle: "Jiangnan’s Sorghum Pocket",
+    localTitleZh: "江南同山·高粱白烧",
+    localStory:
+      "In yellow-rice-wine country, Zhuji’s Tongshan Town kept a crisp red-sorghum solid-state baijiu alive — nicknamed ‘Jiangnan’s Little Moutai’ across Zhejiang tables.",
+    localPairing: "Shaoxing drunken crab, Dongpo pork & braised bamboo shoots",
+    mapBrandZh: "同山烧",
   },
   jiangxi: {
     localTitle: "Whole-Rice Te Aroma",

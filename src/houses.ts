@@ -59,7 +59,7 @@ export const houseProfiles: Record<string, HouseProfile> = {
   },
   luzhou: {
     chapter: "powers",
-    takeaway: "Single-sorghum strong-aroma ancestor, spanning ¥28 Erqu to ¥855 National Cellar 1573.",
+    takeaway: "Single-sorghum strong-aroma ancestor, spanning ¥28 Erqu to ¥864 National Cellar 1573.",
     badge: "5× Gold · Apex",
   },
   fenjiu: {
@@ -211,6 +211,71 @@ export const houseProfiles: Record<string, HouseProfile> = {
     takeaway: "Distilled at Luzhou Laojiao at 45% vol and 750 ml to bridge Sichuan strong aroma into Western bars.",
     badge: "Luzhou Craft",
   },
+  jinsha: {
+    chapter: "regional",
+    takeaway: "Upper-Chishui sauce powerhouse backed by China Resources; book-shaped Zhaiyao leads its banquet push.",
+    badge: "Guizhou Sauce",
+  },
+  yangshao: {
+    chapter: "regional",
+    takeaway: "Henan’s #1 modern distillery — nine-grain Taorong composite aroma in Neolithic painted-pottery amphorae.",
+    badge: "Henan Leader",
+  },
+  kinmen: {
+    chapter: "benchmarks",
+    takeaway: "Taiwan’s >80% share sorghum icon — 58% granite-tunnel kaoliang poured ice-cold from the freezer.",
+    badge: "Taiwan Standard",
+  },
+  jinhui: {
+    chapter: "regional",
+    takeaway: "Gansu’s A-share Northwest flagship — Qinling snowmelt strong aroma aged in 400-year pagoda-tree vats.",
+    badge: "Northwest Power",
+  },
+  lidu: {
+    chapter: "regional",
+    takeaway: "Built over Jiangxi’s 1308 Yuan-dynasty archaeological distillery site; famous for bare-bottle ‘four-aroma’ 1955.",
+    badge: "1308 Yuan Pit",
+  },
+  danquan: {
+    chapter: "regional",
+    takeaway: "Guangxi’s #1 baijiu house — karst-cave aged soft sauce aroma matured inside Nandan’s Dongtian Jiuhai.",
+    badge: "Guangxi Sauce",
+  },
+  tianyoude: {
+    chapter: "benchmarks",
+    takeaway: "Qinghai’s GI highland-barley (青稞) light-aroma benchmark — glacier water and four-stage granite pits.",
+    badge: "Highland Barley",
+  },
+  beidacang: {
+    chapter: "regional",
+    takeaway: "Heilongjiang’s ‘Northern Moutai’ since 1962 — black-soil sorghum sauce aroma at honest everyday prices.",
+    badge: "Northeast Sauce",
+  },
+  jinzhongzi: {
+    chapter: "regional",
+    takeaway: "Anhui’s listed Fuyang house reinvented with China Resources around triple-aroma Fuhexiang (馥合香).",
+    badge: "Anhui Triple",
+  },
+  daohuaxiang: {
+    chapter: "regional",
+    takeaway: "Yichang’s Three Gorges multi-grain strong-aroma giant — a core pillar of Hubei family and wedding tables.",
+    badge: "Hubei Power",
+  },
+  yunmen: {
+    chapter: "regional",
+    takeaway: "Shandong’s Northern Sauce benchmark from Qingzhou — co-drafter of China’s sauce-aroma national standard.",
+    badge: "Northern Sauce",
+  },
+  tanjiu: {
+    chapter: "regional",
+    takeaway: "Sichuan-bank Chishui River base-spirit giant pioneering transparent ‘True Vintage’ ratio back-labels.",
+    badge: "True Vintage",
+  },
+  dukang: {
+    chapter: "regional",
+    takeaway: "Luoyang’s historic strong-aroma namesake of China’s legendary wine ancestor — distinct from Shaanxi’s Baishui Dukang.",
+    badge: "Henan Heritage",
+  },
 
   // IV. Everyday & Street Houses
   hongxing: {
@@ -220,8 +285,8 @@ export const houseProfiles: Record<string, HouseProfile> = {
   },
   niulanshan: {
     chapter: "everyday",
-    takeaway: "China’s highest-volume mass-market house; honest ¥18 solid-liquid blend poured at every skewer stall.",
-    badge: "Blended Daily",
+    takeaway: "China’s highest-volume street house — spans classic ¥18 Bai Niu Er and pure-grain Gold-Label Chen Niang.",
+    badge: "Volume King",
   },
   jiangxiaobai: {
     chapter: "everyday",
@@ -232,5 +297,10 @@ export const houseProfiles: Record<string, HouseProfile> = {
     chapter: "everyday",
     takeaway: "Xinjiang’s beloved daily strong aroma (‘Xinjiang’s Moutai’); Tianshan snowmelt clarity at honest prices.",
     badge: "Regional Daily",
+  },
+  jiujiang: {
+    chapter: "everyday",
+    takeaway: "Founded 1821 in Foshan — Guangdong’s highest-volume 29.5% Chi-aroma rice spirit and Cantonese kitchen icon.",
+    badge: "Cantonese Daily",
   },
 };
