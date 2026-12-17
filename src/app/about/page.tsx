@@ -163,10 +163,9 @@ export default function AboutPage() {
       ) : (
         <div className="prose">
           <p>
-            Of the {skus.length} bottle specimens in this archive, {studioPlateCount} use uniform 1:1 studio photographs
-            shot upright on a soft off-white gallery backdrop (#f6f6f8) with diffused lighting and subtle contact
-            shadow, while {typographicPlateCount} recent market research additions use clean typographic archival
-            specimen plates until matching studio photography is shot.
+            {typographicPlateCount === 0
+              ? `All ${skus.length} bottle plates in this archive use uniform 1:1 studio photographs shot upright on a soft off-white gallery backdrop (#f6f6f8) with diffused lighting and subtle contact shadow, so bottles across tiers, price bands, and banquet guides can be compared side by side without shelf clutter or mismatched aspect ratios.`
+              : `Of the ${skus.length} bottle specimens in this archive, ${studioPlateCount} use uniform 1:1 studio photographs shot upright on a soft off-white gallery backdrop (#f6f6f8) with diffused lighting and subtle contact shadow, while ${typographicPlateCount} recent additions use typographic archival plates.`}
           </p>
         </div>
       )}

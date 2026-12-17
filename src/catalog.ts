@@ -2635,7 +2635,8 @@ export const skus: Sku[] = [
     volume: "500 ml",
     role: "Jinsha’s unmistakable porcelain book-shaped sauce-aroma flagship, backed by China Resources Beer. A mainstay on ¥350–500 business and banquet tables nationwide.",
     roleZh: "金沙酒业书本瓷瓶旗舰酱香，华润体系核心大单品，350–500元商务与宴席热门。",
-    caption: "Archive typographic plate — Jinsha Zhaiyao Zhenpin (摘要酒珍品版).",
+    image: "/images/studio/zhaiyao.jpg",
+    caption: "Jinsha Zhaiyao Zhenpin (摘要酒珍品版), 53% vol 500 ml ceramic book bottle.",
     shops: [],
   },
   {
@@ -2648,7 +2649,8 @@ export const skus: Sku[] = [
     volume: "500 ml",
     role: "Guizhou’s classic everyday upper-Chishui kunsha sauce-aroma line (Fish-Jumping / Five-Star / Diamond editions), long favored by value-minded sauce drinkers.",
     roleZh: "赤水河上游老牌大众口粮酱香，鱼儿酒与钻系列在百元价位口碑扎实。",
-    caption: "Archive typographic plate — Jinsha Huisha (金沙回沙酒).",
+    image: "/images/studio/jinsha-huisha.jpg",
+    caption: "Jinsha Huisha (金沙回沙酒), 53% vol 500 ml crimson ceramic bottle.",
     shops: [],
   },
   {
@@ -2661,7 +2663,8 @@ export const skus: Sku[] = [
     volume: "500 ml",
     role: "Henan’s flagship painted-pottery amphora bottling of nine-grain Taorong composite aroma (陶融香), standing atop the Tianshi Sun / Moon / Star ladder.",
     roleZh: "豫酒龙头仰韶高端旗舰，九粮陶融香型，天时（日/月/星）系列顶梁柱。",
-    caption: "Archive typographic plate — Yangshao Caitaofang Tianshi Sun (仰韶彩陶坊天时·日).",
+    image: "/images/studio/caitaofang-tianshi.jpg",
+    caption: "Yangshao Caitaofang Tianshi Sun (仰韶彩陶坊天时·日), Neolithic amphora bottle.",
     shops: [],
   },
   {
@@ -2674,7 +2677,8 @@ export const skus: Sku[] = [
     volume: "500 ml",
     role: "Henan’s best-selling banquet bottle: a two-compartment pottery vessel holding 46% vol spirit below and 70% vol unblended原浆 in the cap for tableside blending.",
     roleZh: "河南宴席大单品，经典「一瓶两度」分体彩陶瓶（下46度、顶盖藏70度原浆）。",
-    caption: "Archive typographic plate — Yangshao Caitaofang Dili (仰韶彩陶坊地利).",
+    image: "/images/studio/caitaofang-dili.jpg",
+    caption: "Yangshao Caitaofang Dili (仰韶彩陶坊地利), dual-compartment painted-pottery bottle.",
     shops: [],
   },
   {
@@ -2687,7 +2691,8 @@ export const skus: Sku[] = [
     volume: "600 ml",
     role: "Taiwan’s iconic 58% pure-sorghum light-aroma spirit, aged in island granite tunnels and widely poured freezer-chilled neat across Taiwan and overseas Chinese tables.",
     roleZh: "台湾白酒绝对国民标杆，58度纯粮清香高粱，常整瓶冷冻后净饮。",
-    caption: "Archive typographic plate — Kinmen Kaoliang White Gold Dragon 58 (金门高粱白金龙58度).",
+    image: "/images/studio/kinmen-58.jpg",
+    caption: "Kinmen Kaoliang White Gold Dragon 58 (金门高粱白金龙58度), 600 ml twin-dragon bottle.",
     shops: [],
   },
   {
@@ -2700,7 +2705,8 @@ export const skus: Sku[] = [
     volume: "600 ml",
     role: "Five-year granite-tunnel aged Kinmen sorghum in porcelain-and-black presentation — prized by collectors for turning 56% vol fire into ripe plum and honeyed silk.",
     roleZh: "花岗岩坑道陈年五年以上的金门陈高，56度却绵顺生津，藏家追捧。",
-    caption: "Archive typographic plate — Aged Kinmen Kaoliang (金门陈年高粱酒).",
+    image: "/images/studio/kinmen-aged.jpg",
+    caption: "Aged Kinmen Kaoliang (金门陈年高粱酒), 56% vol 600 ml faceted glass decanter.",
     shops: [],
   },
   {
@@ -2713,7 +2719,8 @@ export const skus: Sku[] = [
     volume: "500 ml",
     role: "Gansu’s prestige five-grain strong-aroma flagship, fermented with April cherry-blossom spring qu and aged in 400-year pagoda-tree wooden vats (槐木酒海).",
     roleZh: "甘肃及西北次高端浓香标杆，四月樱花春曲酿造、百年槐木酒海陈储。",
-    caption: "Archive typographic plate — Jinhui 18 (金徽18年).",
+    image: "/images/studio/jinhui-18.jpg",
+    caption: "Jinhui 18 (金徽18年), 46% vol 500 ml crimson porcelain bottle.",
     shops: [],
   },
   {
@@ -2726,7 +2733,8 @@ export const skus: Sku[] = [
     volume: "500 ml",
     role: "Northwest China’s smooth everyday strong-aroma workhorse — gentle 42% vol Qinling snowmelt grain poured across Lanzhou and Longnan family tables.",
     roleZh: "甘肃大众桌上的常青口粮，42度绵柔顺口，性价比突出。",
-    caption: "Archive typographic plate — Soft Jinhui H3 (柔和金徽H3).",
+    image: "/images/studio/jinhui-soft.jpg",
+    caption: "Soft Jinhui H3 (柔和金徽H3), 42% vol 500 ml emerald-white gradient bottle.",
     shops: [],
   },
   {
@@ -2739,7 +2747,8 @@ export const skus: Sku[] = [
     volume: "500 ml",
     role: "The bare-bottle cult sensation from Jiangxi’s 1308 Yuan-dynasty archaeological distillery site — famous for its “one sip, four aromas” complexity and collector pricing.",
     roleZh: "江西元代古窖遗址出品的高端光瓶标杆，以「一口四香」与稀缺产能在藏家圈闻名。",
-    caption: "Archive typographic plate — Lidu Gaoliang 1955 (李渡高粱1955).",
+    image: "/images/studio/lidu-1955.jpg",
+    caption: "Lidu Gaoliang 1955 (李渡高粱1955), 52% vol 500 ml retro bare glass bottle.",
     shops: [],
   },
   {
@@ -2752,7 +2761,8 @@ export const skus: Sku[] = [
     volume: "500 ml",
     role: "The accessible sibling to 1955 in Jiangxi’s Yuan-pit lineage, pairing rice-grain Te aroma with rounded strong-and-sauce depth at 50.8% vol.",
     roleZh: "李渡高粱1955之下的主力大单品，50.8度兼具特香米韵与老窖陈香。",
-    caption: "Archive typographic plate — Lidu Gaoliang 1975 (李渡高粱1975).",
+    image: "/images/studio/lidu-1975.jpg",
+    caption: "Lidu Gaoliang 1975 (李渡高粱1975), 50.8% vol 500 ml retro bare glass bottle.",
     shops: [],
   },
   {
@@ -2765,7 +2775,8 @@ export const skus: Sku[] = [
     volume: "500 ml",
     role: "Guangxi’s flagship karst-cave matured kunsha sauce-aroma bottle — aged in Nandan’s immense Dongtian Jiuhai cavern for a gentler, rounder southern sauce palate.",
     roleZh: "广西第一酱酒主力单品，南丹「洞天酒海」天然溶洞陶坛陈化，风格柔雅。",
-    caption: "Archive typographic plate — Danquan Cave-Aged 15 (丹泉洞藏15).",
+    image: "/images/studio/danquan-15.jpg",
+    caption: "Danquan Cave-Aged 15 (丹泉洞藏15), 53% vol 500 ml burgundy ceramic bottle.",
     shops: [],
   },
   {
@@ -2778,7 +2789,8 @@ export const skus: Sku[] = [
     volume: "500 ml",
     role: "China’s signature Tibetan-plateau highland barley (青稞) light-aroma spirit from Huzhu, Qinghai — fermented four clean turns in granite-slab pits under GI GB/T 19331.",
     roleZh: "青海互助青稞酒代表作，海拔3000米高原青稞花岗岩窖池「四次清」酿制。",
-    caption: "Archive typographic plate — Tianyoude Eco Five-Star (天佑德生态五星).",
+    image: "/images/studio/tianyoude-5star.jpg",
+    caption: "Tianyoude Eco Five-Star (天佑德生态五星), 52% vol 500 ml frosted blue glass bottle.",
     shops: [],
   },
   {
@@ -2791,7 +2803,8 @@ export const skus: Sku[] = [
     volume: "500 ml",
     role: "Northeast China’s beloved “Northern Moutai” — crisp, dry Heilongjiang black-soil sorghum sauce aroma honoring its 1984/1988 Ministry of Light Industry quality medals.",
     roleZh: "「北国茅台」北大仓最经典的口粮代表，黑土大蛇眼高粱北派酱香，百元内口碑常青。",
-    caption: "Archive typographic plate — Beidacang Ministry-Quality Classic (北大仓部优经典).",
+    image: "/images/studio/beidacang-buyou.jpg",
+    caption: "Beidacang Ministry-Quality Classic (北大仓部优经典), 53% vol pinched-waist glass bottle.",
     shops: [],
   },
   {
@@ -2804,7 +2817,8 @@ export const skus: Sku[] = [
     volume: "500 ml",
     role: "Golden Seed’s flagship six-grain, three-qu Anhui Fuhexiang bottle — engineered for a sesame nose, strong-aroma core, and sauce-aroma finish from Ming-era pits.",
     roleZh: "安徽金种子高端复兴旗舰，六粮三曲明代老窖发酵，「芝头、浓韵、酱尾」一口三香。",
-    caption: "Archive typographic plate — Golden Seed Fuhexiang Xin 15 (金种子馥合香馫15).",
+    image: "/images/studio/jinzhongzi-xin15.jpg",
+    caption: "Golden Seed Fuhexiang Xin 15 (金种子馥合香馫15), 50% vol crystal-stoppered glass bottle.",
     shops: [],
   },
   {
@@ -2817,7 +2831,8 @@ export const skus: Sku[] = [
     volume: "500 ml",
     role: "Guangdong’s iconic double-distilled, pork-fat-mellowed Chi-aroma rice spirit — gentle, savory, and found in Cantonese dining rooms and overseas Chinatowns worldwide.",
     roleZh: "广东走量最大的豉香型地理标志名酒，29.5度玉洁冰清，粤菜佐餐与海外华埠常客。",
-    caption: "Archive typographic plate — Jiujiang Shuangzheng 29.5 (九江双蒸29.5度).",
+    image: "/images/studio/jiujiang-29.jpg",
+    caption: "Jiujiang Shuangzheng 29.5 (九江双蒸29.5度), 500 ml classic red-label Cantonese glass bottle.",
     shops: [],
   },
   {
@@ -2830,7 +2845,8 @@ export const skus: Sku[] = [
     volume: "500 ml",
     role: "Yichang’s flagship five-grain Hubei strong-aroma banquet bottle — lush, rounded cellar fruit also bottled at 42% vol for central China tables.",
     roleZh: "湖北宜昌五粮浓香旗舰，窖香幽雅陈香突出，另有42度版畅销荆楚宴席。",
-    caption: "Archive typographic plate — Daohuaxiang Vitality (稻花香活力型).",
+    image: "/images/studio/daohuaxiang-huoli.jpg",
+    caption: "Daohuaxiang Vitality (稻花香活力型), 52% vol 500 ml amber-bronze ceramic bottle.",
     shops: [],
   },
   {
@@ -2843,7 +2859,8 @@ export const skus: Sku[] = [
     volume: "500 ml",
     role: "Shandong’s benchmark Northern Sauce-aroma liquor from Qingzhou — co-drafter of China’s sauce-aroma national standard, cleaner and drier than heavy Guizhou pours.",
     roleZh: "山东青州「北方酱香」标杆，参与起草酱香国标，幽雅净爽、回甘利落。",
-    caption: "Archive typographic plate — Yunmen Chenniang (云门陈酿).",
+    image: "/images/studio/yunmen-chenniang.jpg",
+    caption: "Yunmen Chenniang (云门陈酿), 53% vol 500 ml celadon-green porcelain bottle.",
     shops: [],
   },
   {
@@ -2856,7 +2873,8 @@ export const skus: Sku[] = [
     volume: "500 ml",
     role: "Sichuan Chishui River’s standout “True Vintage” (真年份) kunsha sauce bottle — prints its exact aged base-spirit percentages straight on the bottle.",
     roleZh: "川派赤水河「敢标真年份」口碑之作，公开标注各年份基酒老酒比例。",
-    caption: "Archive typographic plate — Tanjiu Purple Tan (潭酒紫潭).",
+    image: "/images/studio/tanjiu-zitan.jpg",
+    caption: "Tanjiu Purple Tan (潭酒紫潭), 53% vol 500 ml royal-purple ceramic bottle.",
     shops: [],
   },
   {
@@ -2869,7 +2887,8 @@ export const skus: Sku[] = [
     volume: "500 ml",
     role: "Tanjiu’s high-value festive crimson kunsha bottle under Purple Tan — widely cited on Chinese liquor forums as one of the sharpest sub-¥200 Chishui sauce pours.",
     roleZh: "紫潭之下的高性价比大红瓶坤沙酱酒，两百元档赤水河真年份口粮热门。",
-    caption: "Archive typographic plate — Tanjiu Red Tan (潭酒红潭).",
+    image: "/images/studio/tanjiu-hongtan.jpg",
+    caption: "Tanjiu Red Tan (潭酒红潭), 53% vol 500 ml crimson ceramic bottle.",
     shops: [],
   },
   {
@@ -2882,7 +2901,8 @@ export const skus: Sku[] = [
     volume: "500 ml",
     role: "Luoyang Dukang’s flagship cellar-zoned Central Plains strong-aroma bottle, brewed with Xuanwu spring water — distinct from Shaanxi’s light-aroma Baishui Dukang.",
     roleZh: "洛阳杜康分区择窖浓香主力，玄武古泉酿造，与陕西清香白水杜康各成一脉。",
-    caption: "Archive typographic plate — Jiuzu Dukang 12-Cellar (酒祖杜康12窖区).",
+    image: "/images/studio/jiuzu-dukang.jpg",
+    caption: "Jiuzu Dukang 12-Cellar (酒祖杜康12窖区), 52% vol 500 ml navy-and-gold bottle.",
     shops: [],
   },
   // --- Essential mainstream market SKUs added to existing archived houses ---
@@ -2896,7 +2916,8 @@ export const skus: Sku[] = [
     volume: "500 ml",
     role: "Kweichow Moutai’s cult 51% vol “soft sauce” (绵柔酱香) series — two degrees gentler than Flying Fairy, prized by regulars as the smoothest mid-tier Moutai-series pour.",
     roleZh: "茅台系列酒中极受老酒友追捧的51度绵柔酱香，较飞天柔和两度，中端性价比口碑王。",
-    caption: "Archive typographic plate — Moutai Hanjiang 51 (汉酱51度).",
+    image: "/images/studio/hanjiang.jpg",
+    caption: "Moutai Hanjiang 51 (汉酱51度), 500 ml platinum-blue ceramic bottle.",
     shops: [],
   },
   {
@@ -2909,7 +2930,8 @@ export const skus: Sku[] = [
     volume: "100 ml",
     role: "China’s best-selling 100 ml pocket baijiu — pure-grain solid-state mixed aroma (GB/T 10781.8) built for solo noodle bowls, barbecue stalls, and easy travel pours.",
     roleZh: "全国小瓶白酒国民冠军「歪嘴小郎」，100毫升纯粮固态兼香，夜宵撸串标配。",
-    caption: "Archive typographic plate — Classic Xiaolangjiu (经典小郎酒).",
+    image: "/images/studio/xiaolangjiu.jpg",
+    caption: "Classic Xiaolangjiu (经典小郎酒), 45% vol 100 ml crooked-neck pocket flask.",
     shops: [],
   },
   {
@@ -2922,7 +2944,8 @@ export const skus: Sku[] = [
     volume: "500 ml",
     role: "The high-volume younger sibling under Honghualang 15 — festive vermilion stoneware with brisk Chishui sauce aroma for multi-table weddings around ¥220–260.",
     roleZh: "红花郎15之下的走量婚宴大单品，两百余元档最具喜庆辨识度的赤水河酱香。",
-    caption: "Archive typographic plate — Honghualang 10 (红花郎10).",
+    image: "/images/studio/honghualang-10.jpg",
+    caption: "Honghualang 10 (红花郎10), 53% vol 500 ml vermilion gourd porcelain bottle.",
     shops: [],
   },
   {
@@ -2935,7 +2958,8 @@ export const skus: Sku[] = [
     volume: "550 ml",
     role: "The updated successor to Dream Blue M3 — Yanghe’s ¥400 core Jiangsu banquet fighter bridging Sky Blue and M6+ in a crystal-cut sapphire bottle.",
     roleZh: "梦之蓝M3的换代主力，550毫升水晶切面瓶身，400元档江苏宴席核心守门员。",
-    caption: "Archive typographic plate — Dream Blue Crystal (梦之蓝水晶版).",
+    image: "/images/studio/mengzhilan-shuijing.jpg",
+    caption: "Dream Blue Crystal (梦之蓝水晶版), 52% vol 550 ml teardrop crystal glass bottle.",
     shops: [],
   },
   {
@@ -2948,7 +2972,8 @@ export const skus: Sku[] = [
     volume: "475 ml",
     role: "The celebrated step above Laobaifen 10 and below Qinghua 20 — deeper aged pear-blossom roundness in classic Shanxi stoneware at ~¥150–170.",
     roleZh: "老白汾10之上的口碑进阶款，百五十元档清香型质感与性价比兼备的常胜军。",
-    caption: "Archive typographic plate — Lao Bai Fenjiu 15 (老白汾封坛15).",
+    image: "/images/studio/laobaifen-15.jpg",
+    caption: "Lao Bai Fenjiu 15 (老白汾封坛15), 53% vol 475 ml chestnut glazed stoneware jar.",
     shops: [],
   },
   {
@@ -2961,7 +2986,8 @@ export const skus: Sku[] = [
     volume: "500 ml",
     role: "Jiannanchun’s festive red-gold sub-banquet workhorse beneath Crystal Sword — crisp Mianzhu five-grain snap in the ¥110–150 range.",
     roleZh: "水晶剑之下的百元档宴席与口粮主力，红金喜庆包装，延续绵竹爽冽五粮风格。",
-    caption: "Archive typographic plate — Jinjiannan K6 (金剑南K6).",
+    image: "/images/studio/jinjiannan-k6.jpg",
+    caption: "Jinjiannan K6 (金剑南K6), 52% vol 500 ml crimson-and-gold waisted bottle.",
     shops: [],
   },
   {
@@ -2974,7 +3000,8 @@ export const skus: Sku[] = [
     volume: "500 ml",
     role: "The cult retro “Worker-Peasant-Soldier” (工农牌) glass bottling honoring Luzhou’s 1960s export glory — widely praised by purists as the truest bridge to Guojiao 1573.",
     roleZh: "复刻六十年代「工农牌」老标的酒友心头好，团购口碑极高，被视作最接近1573风骨的特曲。",
-    caption: "Archive typographic plate — Luzhou Tequ 1960s Edition (泸州老窖特曲60版).",
+    image: "/images/studio/tequ-60.jpg",
+    caption: "Luzhou Tequ 1960s Edition (泸州老窖特曲60版), 52% vol retro yellow-label glass bottle.",
     shops: [],
   },
   {
@@ -2988,7 +3015,8 @@ export const skus: Sku[] = [
     volume: "500 ml",
     role: "Niulanshan’s landmark 100% pure-grain solid-state response (five grains, GB/T 10781.1 strong aroma) to China’s June 2022 GB/T 15109 regulation on flavoring-added blends.",
     roleZh: "应对2022年白酒新国标推出的100%纯粮固态五粮浓香光瓶（42.3度，GB/T 10781.1），承接白牛二升级。",
-    caption: "Archive typographic plate — Niulanshan Gold-Label Chen Niang (牛栏山金标陈酿).",
+    image: "/images/studio/niulan-jinbiao.jpg",
+    caption: "Niulanshan Gold-Label Chen Niang (牛栏山金标陈酿), 42.3% vol pure-grain glass bottle.",
     shops: [],
   },
   {
@@ -3001,7 +3029,8 @@ export const skus: Sku[] = [
     volume: "500 ml",
     role: "Zhenjiu’s prestige Zunyi sauce-aroma tier above Zhen 15 — deeper roasted walnut, aged soy patina, and longer cellar finish from the 1975 off-site Maotai lineage.",
     roleZh: "珍十五之上的珍酒高端旗舰，陈香老熟度显著提升，定位六七百元次高端酱香商务局。",
-    caption: "Archive typographic plate — Zhenjiu Zhen 30 (珍酒珍三十).",
+    image: "/images/studio/zhen-30.jpg",
+    caption: "Zhenjiu Zhen 30 (珍酒珍三十), 53% vol matte-black and emerald-cap porcelain bottle.",
     shops: [],
   },
   {
@@ -3014,7 +3043,8 @@ export const skus: Sku[] = [
     volume: "500 ml",
     role: "Anhui’s surging ¥90–130 cave-aged strong-aroma bestseller (also widely poured at 42% vol across Hefei and Lu’an), powering Yingjia’s rise across East China.",
     roleZh: "徽酒百元档现象级爆款洞藏浓香（另有42度畅销省内），绵甜净爽、家宴走量惊人。",
-    caption: "Archive typographic plate — Yingjia Dongcang 6 (迎驾生态洞藏6).",
+    image: "/images/studio/yingjia-dc6.jpg",
+    caption: "Yingjia Dongcang 6 (迎驾生态洞藏6), 52% vol 500 ml champagne-gold ceramic bottle.",
     shops: [],
   },
   {
@@ -3027,7 +3057,8 @@ export const skus: Sku[] = [
     volume: "500 ml",
     role: "Xijiu’s golden-box entry banquet sauce pour beneath Cellar 1988 — clean, gentle Chishui River kunsha craft routinely cited as a benchmark around ¥150–200.",
     roleZh: "窖藏1988之下的金盒习酒主力，百五十至两百元档极稳健的大曲纯粮酱香。",
-    caption: "Archive typographic plate — Xijiu Golden Quality (金质习酒).",
+    image: "/images/studio/xijiu-jinzhi.jpg",
+    caption: "Xijiu Golden Quality (金质习酒), 53% vol 500 ml ivory-and-gold porcelain bottle.",
     shops: [],
   },
 ];
