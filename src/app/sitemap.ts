@@ -1,9 +1,13 @@
 import type { MetadataRoute } from "next";
-import { brands, skus } from "@/catalog";
+import { brands, skus, skusForBrand } from "@/catalog";
 import { PRODUCTION_ORIGIN, siteOrigin } from "@/lib/site";
 
 // Resolve origin from the deploy environment, not a localhost build snapshot.
 export const dynamic = "force-dynamic";
+
+// Deterministic catalog revision timestamp used when the deploy host does not
+// inject VERCEL_GIT_COMMIT_AUTHOR_DATE, so crawlers see a stable <lastmod>.
+const CATALOG_LAST_MODIFIED = new Date("2026-12-17T00:00:00Z");
 
 const STATIC_PATHS = [
   "/",
@@ -45,30 +49,37 @@ function sitemapUrl(origin: string, path: string): string {
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const origin = sitemapOrigin();
-  // Only emit lastmod when Vercel provides a stable commit timestamp. A fresh
-  // `new Date()` on every request makes every URL look modified on each crawl.
   const lastModified = process.env.VERCEL_GIT_COMMIT_AUTHOR_DATE
     ? new Date(process.env.VERCEL_GIT_COMMIT_AUTHOR_DATE)
-    : undefined;
+    : CATALOG_LAST_MODIFIED;
 
   return [
     ...STATIC_PATHS.map((path) => ({
       url: sitemapUrl(origin, path),
-      ...(lastModified ? { lastModified } : {}),
+      lastModified,
       changeFrequency: path === "/" ? ("daily" as const) : ("weekly" as const),
       priority: STATIC_PRIORITY[path],
     })),
-    ...brands.map((brand) => ({
-      url: sitemapUrl(origin, `/brand/${brand.id}`),
-      ...(lastModified ? { lastModified } : {}),
-      changeFrequency: "monthly" as const,
-      priority: 0.75,
-    })),
+    ...brands.map((brand) => {
+      const images = skusForBrand(brand.id)
+        .map((sku) => sku.image)
+        .filter((img): img is string => Boolean(img))
+        .map((img) => sitemapUrl(origin, img));
+
+      return {
+        url: sitemapUrl(origin, `/brand/${brand.id}`),
+        lastModified,
+        changeFrequency: "monthly" as const,
+        priority: 0.75,
+        ...(images.length > 0 ? { images } : {}),
+      };
+    }),
     ...skus.map((sku) => ({
       url: sitemapUrl(origin, `/sku/${sku.id}`),
-      ...(lastModified ? { lastModified } : {}),
+      lastModified,
       changeFrequency: "weekly" as const,
       priority: 0.8,
+      ...(sku.image ? { images: [sitemapUrl(origin, sku.image)] } : {}),
     })),
   ];
 }
