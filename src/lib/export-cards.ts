@@ -117,7 +117,7 @@ export async function downloadSpecimenCard(opts: {
   const boxY = 148;
   const boxW = W - 128;
   const boxH = 640;
-  ctx.fillStyle = "#f6f6f8";
+  ctx.fillStyle = "#f2f0eb";
   ctx.fillRect(boxX, boxY, boxW, boxH);
   ctx.strokeStyle = "rgba(0,0,0,0.08)";
   ctx.strokeRect(boxX, boxY, boxW, boxH);
@@ -358,7 +358,7 @@ async function renderPassportCardCanvas(opts: PassportCardOptions): Promise<HTML
     ctx.strokeStyle = "rgba(0,0,0,0.1)";
     ctx.strokeRect(x, y, bW, bH);
 
-    ctx.fillStyle = "#f6f6f8";
+    ctx.fillStyle = "#f2f0eb";
     ctx.fillRect(x + 12, y + 12, bW - 24, 182);
     if (b.image) {
       const img = await loadImage(b.image);
@@ -429,7 +429,7 @@ export async function downloadTablePrescriptionCard(opts: {
   ctx.fillText(`${opts.occasion} · ${opts.region}`, 140, 118);
 
   // Bottle box
-  ctx.fillStyle = "#f6f6f8";
+  ctx.fillStyle = "#f2f0eb";
   ctx.fillRect(64, 156, 420, 420);
   if (opts.primarySku.image) {
     const img = await loadImage(opts.primarySku.image);
@@ -560,7 +560,7 @@ export async function downloadTierListCard(
       const tx = startX + col * (tileSize + 10);
       const ty = y + 14 + line * (tileSize + 28);
 
-      ctx.fillStyle = "#f6f6f8";
+      ctx.fillStyle = "#f2f0eb";
       ctx.fillRect(tx, ty, tileSize, tileSize);
       ctx.strokeStyle = "rgba(0,0,0,0.08)";
       ctx.strokeRect(tx, ty, tileSize, tileSize);

@@ -290,7 +290,7 @@ h1 {
 }
 .face {
   aspect-ratio: 1;
-  background: #f6f6f8;
+  background: #f2f0eb;
   border-radius: 12px;
   overflow: hidden;
   border: 1px solid rgba(0, 0, 0, 0.06);
@@ -717,7 +717,7 @@ h1 {
   height: 68px;
   flex: none;
   border-radius: 10px;
-  background: #f6f6f8;
+  background: #f2f0eb;
   border: 1px solid rgba(0, 0, 0, 0.06);
   overflow: hidden;
   display: grid;
@@ -828,7 +828,7 @@ h1 {
   width: 40px;
   height: 40px;
   border-radius: 8px;
-  background: #f6f6f8;
+  background: #f2f0eb;
   border: 1px solid rgba(0, 0, 0, 0.06);
   overflow: hidden;
   display: grid;
@@ -916,7 +916,7 @@ h1 {
   align-items: start;
 }
 .sku-photo {
-  background: #f6f6f8;
+  background: #f2f0eb;
   border-radius: 16px;
   border: 1px solid rgba(0, 0, 0, 0.06);
   overflow: hidden;
@@ -1274,7 +1274,7 @@ h1 {
   object-fit: cover;
   object-position: center;
   border-radius: 10px;
-  background: #f6f6f8;
+  background: #f2f0eb;
   border: 1px solid rgba(0, 0, 0, 0.06);
 }
 .sheet-plate {
@@ -1453,7 +1453,7 @@ h1 {
   display: grid;
   place-items: center;
   border-radius: 10px;
-  background: #f6f6f8;
+  background: #f2f0eb;
   border: 1px solid rgba(0, 0, 0, 0.06);
   overflow: hidden;
 }
@@ -1907,7 +1907,7 @@ h1 {
   height: 64px;
   flex: none;
   border-radius: 8px;
-  background: #f6f6f8;
+  background: #f2f0eb;
   border: 1px solid rgba(0, 0, 0, 0.06);
   overflow: hidden;
 }
@@ -2561,7 +2561,7 @@ h1 {
   height: 34px;
   border-radius: 6px;
   object-fit: cover;
-  background: #f6f6f8;
+  background: #f2f0eb;
   pointer-events: none;
 }
 .ranker-tray {
@@ -2718,7 +2718,7 @@ h1 {
   border-radius: 10px;
   overflow: hidden;
   border: 1px solid var(--line);
-  background: #f6f6f8;
+  background: #f2f0eb;
 }
 .panic-thumb img {
   width: 100%;
@@ -2906,7 +2906,7 @@ h1 {
   position: relative;
   display: block;
   aspect-ratio: 1 / 1;
-  background: #f6f6f8;
+  background: #f2f0eb;
   border-bottom: 1px solid var(--line);
   overflow: hidden;
 }
@@ -3151,7 +3151,7 @@ h1 {
   height: 82px;
   flex: none;
   border-radius: 10px;
-  background: #f6f6f8;
+  background: #f2f0eb;
   border: 1px solid rgba(0, 0, 0, 0.06);
   overflow: hidden;
 }
@@ -3321,7 +3321,7 @@ h1 {
   border-radius: 8px;
   object-fit: cover;
   border: 1px solid var(--line);
-  background: #f6f6f8;
+  background: #f2f0eb;
 }
 .trap-swap strong {
   display: block;
