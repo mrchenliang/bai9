@@ -7,7 +7,7 @@ export const dynamic = "force-dynamic";
 
 // Deterministic catalog revision timestamp used when the deploy host does not
 // inject VERCEL_GIT_COMMIT_AUTHOR_DATE, so crawlers see a stable <lastmod>.
-const CATALOG_LAST_MODIFIED = new Date("2026-12-17T00:00:00Z");
+const CATALOG_LAST_MODIFIED = new Date("2026-12-19T00:00:00Z");
 
 const STATIC_PATHS = [
   "/",

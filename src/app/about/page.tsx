@@ -164,8 +164,8 @@ export default function AboutPage() {
         <div className="prose">
           <p>
             {typographicPlateCount === 0
-              ? `All ${skus.length} bottle plates in this archive use uniform 1:1 studio photographs shot upright on a soft off-white gallery backdrop (#f6f6f8) with diffused lighting and subtle contact shadow, so bottles across tiers, price bands, and banquet guides can be compared side by side without shelf clutter or mismatched aspect ratios.`
-              : `Of the ${skus.length} bottle specimens in this archive, ${studioPlateCount} use uniform 1:1 studio photographs shot upright on a soft off-white gallery backdrop (#f6f6f8) with diffused lighting and subtle contact shadow, while ${typographicPlateCount} recent additions use typographic archival plates.`}
+              ? `All ${skus.length} bottle plates in this archive are genuine product photographs sourced from Chinese archival listings and standardized onto a uniform 1:1 warm off-white gallery backdrop (#f5f4f1) with consistent bottle scale, baseline alignment, and soft contact shadow — with no AI-generated bottle renderings — so specimens across tiers, price bands, and banquet guides can be compared side by side without shelf clutter or mismatched framing.`
+              : `Of the ${skus.length} bottle specimens in this archive, ${studioPlateCount} are genuine product photographs standardized onto a uniform 1:1 warm off-white gallery backdrop (#f5f4f1) with consistent scale and soft contact shadow, while ${typographicPlateCount} recent additions use typographic archival plates.`}
           </p>
         </div>
       )}
